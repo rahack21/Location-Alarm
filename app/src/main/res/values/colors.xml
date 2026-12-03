@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F4F5F2</color>
+    <color name="card">#FFFFFF</color>
+    <color name="ink">#11161D</color>
+    <color name="mute">#5B6572</color>
+    <color name="line">#DFE3E6</color>
+    <color name="go">#0F9D63</color>
+    <color name="go_soft">#D9F3E7</color>
+    <color name="on_go">#FFFFFF</color>
+    <color name="alarm">#D7362A</color>
+    <color name="me">#1D5CFF</color>
+    <color name="stat_bg">#F0F2EF</color>
+</resources>
